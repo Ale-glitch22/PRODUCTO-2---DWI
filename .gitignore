@@ -1,0 +1,6 @@
+# Ignorar carpetas y archivos temporales
+node_modules/
+*.class
+
+# Si también quieres ignorar tu carpeta de Node completa:
+Node/
