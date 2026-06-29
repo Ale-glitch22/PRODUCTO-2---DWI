@@ -6,3 +6,10 @@ Ejectuar --> java Java.Punto1
 
 El archivo .class solo es el compilador del archivo .java
 funciona igual 
+
+---------------------------------------------------------------------------------------------------------------------
+
+Para el punto 2 actualizamos y ejecutamos con los comandos cada vez que un numero sea diferente 
+
+javac Java/Punto2.java
+java Java.Punto2

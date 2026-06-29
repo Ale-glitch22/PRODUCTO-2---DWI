@@ -1,6 +1,12 @@
-# Ignorar carpetas y archivos temporales
+# Carpetas generadas y temporales
+bin/
+obj/
 node_modules/
 *.class
-
-# Si también quieres ignorar tu carpeta de Node completa:
-Node/
+*.dll
+*.exe
+*.pdb
+*.json.cache
+*.nuget.cache
+.vscode/
+.DS_Store
