@@ -1,0 +1,8 @@
+Para poder ejecutar correctamente el punto uno
+
+Al cambiar un nuemero volvemos a actualizar con el comando y ejecutamos
+Actualizar --> javac Java/Punto1.java
+Ejectuar --> java Java.Punto1
+
+El archivo .class solo es el compilador del archivo .java
+funciona igual 

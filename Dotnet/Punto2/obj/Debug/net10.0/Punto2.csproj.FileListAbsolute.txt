@@ -1,0 +1,15 @@
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\bin\Debug\net10.0\Punto2.exe
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\bin\Debug\net10.0\Punto2.deps.json
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\bin\Debug\net10.0\Punto2.runtimeconfig.json
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\bin\Debug\net10.0\Punto2.dll
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\bin\Debug\net10.0\Punto2.pdb
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.AssemblyInfoInputs.cache
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.AssemblyInfo.cs
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.csproj.CoreCompileInputs.cache
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.sourcelink.json
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.dll
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\refint\Punto2.dll
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.pdb
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\Punto2.genruntimeconfig.cache
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\Dotnet\Punto2\obj\Debug\net10.0\ref\Punto2.dll
