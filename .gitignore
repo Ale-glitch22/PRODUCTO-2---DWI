@@ -9,4 +9,6 @@ node_modules/
 *.json.cache
 *.nuget.cache
 .vscode/
-.DS_Store
+.DS_Store/Rust/target/
+**/*.rs.bk
+.vscode/
