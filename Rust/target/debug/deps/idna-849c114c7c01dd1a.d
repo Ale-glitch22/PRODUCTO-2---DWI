@@ -1,0 +1,10 @@
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\rust\target\debug\deps\idna-849c114c7c01dd1a.d: C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\rust\target\debug\deps\libidna-849c114c7c01dd1a.rlib: C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ALEJANDRO LARA\Documents\UTP\9 B\Desarrollo web integral\Producto 2\PRODUCTO-2---DWI\rust\target\debug\deps\libidna-849c114c7c01dd1a.rmeta: C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs
+
+C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\lib.rs:
+C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\deprecated.rs:
+C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\punycode.rs:
+C:\Users\ALEJANDRO\ LARA\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\idna-1.1.0\src\uts46.rs:
